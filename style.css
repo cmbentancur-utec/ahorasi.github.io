@@ -1,0 +1,79 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: black;
+}
+
+.juego {
+    position: relative;
+    width: 100vw;
+}
+
+#escena {
+    display: block;
+    width: 100vw;
+    height: auto;
+}
+
+
+/* ==========================================
+   BOTONES
+   ========================================== */
+
+button {
+    position: absolute;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 10;
+}
+
+
+/* ==========================================
+   PLAY - START
+   ========================================== */
+
+#opcion1 {
+    top: 49%;
+    left: 34%;
+    width: 33%;
+    height: 19%;
+}
+
+
+/* ==========================================
+   PREV
+   ========================================== */
+
+#previo {
+    top: 89%;
+    left: 58%;
+    width: 18%;
+    height: 11%;
+}
+
+
+/* ==========================================
+   NEXT
+   ========================================== */
+
+#siguiente {
+    top: 89%;
+    left: 77%;
+    width: 18%;
+    height: 11%;
+}
+
+
+/* ==========================================
+   RESTART
+   ========================================== */
+
+#reiniciar {
+    top: 81%;
+    left: 36%;
+    width: 31%;
+    height: 11%;
+}
